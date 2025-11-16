@@ -1,0 +1,129 @@
+Collecting transformers
+  Using cached transformers-4.57.1-py3-none-any.whl.metadata (43 kB)
+Collecting filelock (from transformers)
+  Downloading filelock-3.20.0-py3-none-any.whl.metadata (2.1 kB)
+Collecting huggingface-hub<1.0,>=0.34.0 (from transformers)
+  Using cached huggingface_hub-0.36.0-py3-none-any.whl.metadata (14 kB)
+Collecting numpy>=1.17 (from transformers)
+  Using cached numpy-2.2.6-cp310-cp310-win_amd64.whl.metadata (60 kB)
+Collecting packaging>=20.0 (from transformers)
+  Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pyyaml>=5.1 (from transformers)
+  Using cached pyyaml-6.0.3-cp310-cp310-win_amd64.whl.metadata (2.4 kB)
+Collecting regex!=2019.12.17 (from transformers)
+  Downloading regex-2025.11.3-cp310-cp310-win_amd64.whl.metadata (41 kB)
+Collecting requests (from transformers)
+  Using cached requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers)
+  Using cached tokenizers-0.22.1-cp39-abi3-win_amd64.whl.metadata (6.9 kB)
+Collecting safetensors>=0.4.3 (from transformers)
+  Downloading safetensors-0.6.2-cp38-abi3-win_amd64.whl.metadata (4.1 kB)
+Collecting tqdm>=4.27 (from transformers)
+  Downloading tqdm-4.67.1-py3-none-any.whl.metadata (57 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub<1.0,>=0.34.0->transformers)
+  Downloading fsspec-2025.10.0-py3-none-any.whl.metadata (10 kB)
+Collecting typing-extensions>=3.7.4.3 (from huggingface-hub<1.0,>=0.34.0->transformers)
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting colorama (from tqdm>=4.27->transformers)
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting charset_normalizer<4,>=2 (from requests->transformers)
+  Downloading charset_normalizer-3.4.4-cp310-cp310-win_amd64.whl.metadata (38 kB)
+Collecting idna<4,>=2.5 (from requests->transformers)
+  Downloading idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+Collecting urllib3<3,>=1.21.1 (from requests->transformers)
+  Downloading urllib3-2.5.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting certifi>=2017.4.17 (from requests->transformers)
+  Downloading certifi-2025.11.12-py3-none-any.whl.metadata (2.5 kB)
+Using cached transformers-4.57.1-py3-none-any.whl (12.0 MB)
+Using cached huggingface_hub-0.36.0-py3-none-any.whl (566 kB)
+Downloading numpy-2.2.6-cp310-cp310-win_amd64.whl (12.9 MB)
+   ---------------------------------------- 0.0/12.9 MB ? eta -:--:--   ------- -------------------------------- 2.4/12.9 MB 12.2 MB/s eta 0:00:01   ------------- -------------------------- 4.5/12.9 MB 11.7 MB/s eta 0:00:01   ----------------- ---------------------- 5.5/12.9 MB 9.1 MB/s eta 0:00:01   ----------------- ---------------------- 5.8/12.9 MB 7.2 MB/s eta 0:00:01   ----------------- ---------------------- 5.8/12.9 MB 7.2 MB/s eta 0:00:01   ------------------- -------------------- 6.3/12.9 MB 5.0 MB/s eta 0:00:02   --------------------- ------------------ 6.8/12.9 MB 4.6 MB/s eta 0:00:02   ----------------------- ---------------- 7.6/12.9 MB 4.4 MB/s eta 0:00:02   -------------------------- ------------- 8.4/12.9 MB 4.4 MB/s eta 0:00:02   ----------------------------- ---------- 9.4/12.9 MB 4.5 MB/s eta 0:00:01   --------------------------------- ------ 10.7/12.9 MB 4.6 MB/s eta 0:00:01   ------------------------------------- -- 12.1/12.9 MB 4.8 MB/s eta 0:00:01   ---------------------------------------- 12.9/12.9 MB 4.8 MB/s eta 0:00:00
+Downloading packaging-25.0-py3-none-any.whl (66 kB)
+Using cached pyyaml-6.0.3-cp310-cp310-win_amd64.whl (158 kB)
+Downloading regex-2025.11.3-cp310-cp310-win_amd64.whl (277 kB)
+Downloading safetensors-0.6.2-cp38-abi3-win_amd64.whl (320 kB)
+Using cached tokenizers-0.22.1-cp39-abi3-win_amd64.whl (2.7 MB)
+Downloading tqdm-4.67.1-py3-none-any.whl (78 kB)
+Downloading filelock-3.20.0-py3-none-any.whl (16 kB)
+Using cached requests-2.32.5-py3-none-any.whl (64 kB)
+Downloading certifi-2025.11.12-py3-none-any.whl (159 kB)
+Downloading charset_normalizer-3.4.4-cp310-cp310-win_amd64.whl (107 kB)
+Downloading fsspec-2025.10.0-py3-none-any.whl (200 kB)
+Downloading idna-3.11-py3-none-any.whl (71 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Downloading urllib3-2.5.0-py3-none-any.whl (129 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Installing collected packages: urllib3, typing-extensions, safetensors, regex, pyyaml, packaging, numpy, idna, fsspec, filelock, colorama, charset_normalizer, certifi, tqdm, requests, huggingface-hub, tokenizers, transformers
+  Attempting uninstall: urllib3
+    Found existing installation: urllib3 2.3.0
+    Uninstalling urllib3-2.3.0:
+      Successfully uninstalled urllib3-2.3.0
+  Attempting uninstall: typing-extensions
+    Found existing installation: typing_extensions 4.15.0
+    Uninstalling typing_extensions-4.15.0:
+      Successfully uninstalled typing_extensions-4.15.0
+  Attempting uninstall: safetensors
+    Found existing installation: safetensors 0.5.3
+    Uninstalling safetensors-0.5.3:
+      Successfully uninstalled safetensors-0.5.3
+  Attempting uninstall: regex
+    Found existing installation: regex 2024.11.6
+    Uninstalling regex-2024.11.6:
+      Successfully uninstalled regex-2024.11.6
+  Attempting uninstall: pyyaml
+    Found existing installation: PyYAML 6.0.3
+    Uninstalling PyYAML-6.0.3:
+      Successfully uninstalled PyYAML-6.0.3
+  Attempting uninstall: packaging
+    Found existing installation: packaging 24.2
+    Uninstalling packaging-24.2:
+      Successfully uninstalled packaging-24.2
+  Attempting uninstall: numpy
+    Found existing installation: numpy 1.26.4
+    Uninstalling numpy-1.26.4:
+      Successfully uninstalled numpy-1.26.4
+  Attempting uninstall: idna
+    Found existing installation: idna 3.4
+    Uninstalling idna-3.4:
+      Successfully uninstalled idna-3.4
+  Attempting uninstall: fsspec
+    Found existing installation: fsspec 2024.10.0
+    Uninstalling fsspec-2024.10.0:
+      Successfully uninstalled fsspec-2024.10.0
+  Attempting uninstall: filelock
+    Found existing installation: filelock 3.18.0
+    Uninstalling filelock-3.18.0:
+      Successfully uninstalled filelock-3.18.0
+  Attempting uninstall: colorama
+    Found existing installation: colorama 0.4.6
+    Uninstalling colorama-0.4.6:
+      Successfully uninstalled colorama-0.4.6
+  Attempting uninstall: charset_normalizer
+    Found existing installation: charset-normalizer 2.1.1
+    Uninstalling charset-normalizer-2.1.1:
+      Successfully uninstalled charset-normalizer-2.1.1
+  Attempting uninstall: certifi
+    Found existing installation: certifi 2025.10.5
+    Uninstalling certifi-2025.10.5:
+      Successfully uninstalled certifi-2025.10.5
+  Attempting uninstall: tqdm
+    Found existing installation: tqdm 4.67.0
+    Uninstalling tqdm-4.67.0:
+      Successfully uninstalled tqdm-4.67.0
+  Attempting uninstall: requests
+    Found existing installation: requests 2.32.5
+    Uninstalling requests-2.32.5:
+      Successfully uninstalled requests-2.32.5
+  Attempting uninstall: huggingface-hub
+    Found existing installation: huggingface-hub 0.36.0
+    Uninstalling huggingface-hub-0.36.0:
+      Successfully uninstalled huggingface-hub-0.36.0
+  Attempting uninstall: tokenizers
+    Found existing installation: tokenizers 0.22.1
+    Uninstalling tokenizers-0.22.1:
+      Successfully uninstalled tokenizers-0.22.1
+  Attempting uninstall: transformers
+    Found existing installation: transformers 4.57.1
+    Uninstalling transformers-4.57.1:
+      Successfully uninstalled transformers-4.57.1
+Successfully installed certifi-2025.11.12 charset_normalizer-3.4.4 colorama-0.4.6 filelock-3.20.0 fsspec-2025.10.0 huggingface-hub-0.36.0 idna-3.11 numpy-2.2.6 packaging-25.0 pyyaml-6.0.3 regex-2025.11.3 requests-2.32.5 safetensors-0.6.2 tokenizers-0.22.1 tqdm-4.67.1 transformers-4.57.1 typing-extensions-4.15.0 urllib3-2.5.0
